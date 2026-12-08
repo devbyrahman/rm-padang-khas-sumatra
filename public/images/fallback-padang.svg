@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DCFCE7" />
+      <stop offset="100%" stop-color="#BBF7D0" />
+    </linearGradient>
+    <linearGradient id="leaf" x1="220" y1="150" x2="580" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#166534" />
+      <stop offset="100%" stop-color="#14532D" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)" />
+  <circle cx="400" cy="285" r="145" fill="#F0FDF4" stroke="#166534" stroke-width="6" stroke-dasharray="14 10" />
+  <path d="M295 315C295 235 370 185 485 190C492 295 430 370 330 365C310 364 295 342 295 315Z" fill="url(#leaf)" opacity="0.92" />
+  <path d="M315 340C365 290 420 245 482 194" stroke="#DCFCE7" stroke-width="5" stroke-linecap="round" />
+  <text x="400" y="485" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="700" fill="#14532D">
+    RM Padang Selera Minang
+  </text>
+  <text x="400" y="518" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" fill="#166534">
+    Masakan Otentik Minang Segar Setiap Hari
+  </text>
+</svg>
